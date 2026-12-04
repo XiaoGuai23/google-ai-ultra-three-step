@@ -1,0 +1,25 @@
+# 发行包放 GitHub Release，不进仓库历史
+*.zip
+SHA256SUMS.txt
+
+# 运行期状态：含真实 purchaseToken / orderId，任何情况下都不要入库
+multiline-ultra-report/*.json
+multiline-ultra-report/*.db
+multiline-ultra-report/*.tmp
+multiline-ultra-report/library-live/
+
+# Python / 运行缓存
+__pycache__/
+*.pyc
+*.pyo
+.runtime/
+.venv/
+venv/
+
+# 本机环境（01 会重新生成）
+_env.local.bat
+
+# 系统杂物
+Thumbs.db
+desktop.ini
+.DS_Store
